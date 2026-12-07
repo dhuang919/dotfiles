@@ -223,7 +223,6 @@ function tp {
 # "Work work" - open all apps needed to start the workday
 function ww {
   open -a /System/Applications/Calendar.app
-  open -a /System/Applications/Messages.app
   open -a /Applications/Google\ Chrome.app "https://bba.bloomberg.com"
   open -a /Applications/Docker.app
   open -a /Applications/Spotify.app
