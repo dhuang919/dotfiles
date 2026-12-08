@@ -21,7 +21,6 @@ prSections:
   - title: Runtime
     filters: >-
       is:open
-      is:pr
       archived:false
       org:bbenv
       org:systems-core-environment
@@ -34,11 +33,11 @@ prSections:
       org:rtcpu
       org:bbrc
       org:cores
-      org:svcm
   - title: Involved
     filters: is:open involves:@me -author:@me
   - title: My Assigned
     filters: >-
+      is:open
       assignee:@me
     layout:
       author:
@@ -156,4 +155,3 @@ pager:
   diff: delta
 confirmQuit: false
 showAuthorIcons: true
-smartFilteringAtLaunch: true
