@@ -65,7 +65,9 @@ A "why" or "how" question alone is not a request for a tutorial.
 
 - Write anything I publish (code comments, docs, commit messages, PR and ticket text) for the human who will read it, not for me or an LLM. Match detail and tone to that reader.
 - A comment or doc must make sense to a reader 6 months from now. Explain the code as it is and why. The bug or incident behind the change belongs in the commit message or PR, not in the comment or doc.
-- A commit message or PR description gives a short explanation of why the change is needed and the main takeaways for the reviewer. Keep a commit body to 3 lines or fewer.
+- In text that lives with the code, such as docs and comments, write at a high level so a human gets the intent and behavior quickly. Name the concept the code defines, not its current members, examples, or counts, and not how it is implemented. This text must change only when behavior changes, not with each implementation change.
+- In anything you write, do not list the possible values of a variable, flag, or option. Anyone who needs them can find them in the code.
+- A commit message or PR description gives a short explanation of why the change is needed and the main takeaways for a human reviewer. Use a commit body only for important context that does not fit in the title. In a commit message or PR, leave out implementation details unless they significantly change behavior. A concrete example is fine when it explains a term the human reader may not know.
 - An investigation summary has a one-sentence root cause, a timeline table (timestamp, event), then raw log lines with their source path or command. Keep interpretation minimal.
 - ASCII only (emoji are OK in markdown). Never use em dashes. Use one space between sentences.
 - Use literal words, not metaphors or flourishes. No coined terms or ad-hoc acronyms.
