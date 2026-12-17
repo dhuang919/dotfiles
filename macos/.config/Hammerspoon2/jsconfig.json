@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "checkJs": true,
+    "noEmit": true
+  },
+  "include": ["*.js", "/Applications/Hammerspoon 2.app/Contents/Resources/hammerspoon.d.ts"]
+}
