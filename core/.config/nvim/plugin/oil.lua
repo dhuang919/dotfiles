@@ -9,7 +9,6 @@ vim.pack.add({
 
 require("mini.icons").setup()
 require("oil").setup({
-  default_file_exporer = true,
   keymaps = {
     ["<C-v>"] = { "actions.select", opts = { vertical = true }, desc = "[oil] Open in a vertical split" },
     ["<C-x>"] = { "actions.select", opts = { horizontal = true }, desc = "[oil] Open in a horizontal split" },

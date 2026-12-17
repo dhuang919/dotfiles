@@ -1,7 +1,6 @@
 local k = vim.keymap
 
--- disable command mode
-k.set("n", "Q", "")
+-- disable the command-line window
 k.set("n", "q:", "")
 
 -- unhighlight with esc
@@ -20,15 +19,12 @@ k.set("n", "<leader>m", "<cmd>Mason<cr>", { desc = "Mason" })
 k.set("n", "<leader>`", "o```<cr><cr>```<esc>kA", { desc = "Insert code block" })
 
 -- disable mouse/trackpad scrolling
-local modes = { "n", "v", "i" }
-local scroll_keys =
-  { "<ScrollWheelUp>", "<ScrollWheelDown>", "<ScrollWheelLeft>", "<ScrollWheelRight>" }
-
-for _, mode in ipairs(modes) do
-  for _, key in ipairs(scroll_keys) do
-    k.set(mode, key, "<Nop>", { silent = true })
-  end
-end
+k.set(
+  { "n", "v", "i" },
+  { "<ScrollWheelUp>", "<ScrollWheelDown>", "<ScrollWheelLeft>", "<ScrollWheelRight>" },
+  "<Nop>",
+  { silent = true }
+)
 
 -- deletes go to register 'd' instead of default register
 k.set({"n", "x"}, "d", '"dd')
