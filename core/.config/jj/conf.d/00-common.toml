@@ -1,13 +1,13 @@
 "$schema" = "https://jj-vcs.github.io/jj/latest/config-schema.json"
 
 [aliases]
-lcis = ["log", "--no-graph", "--reversed", "-r", "::@ ~ ::main", "-T", "\"- \" ++ commit_id.short(7) ++ \" \" ++ description.first_line() ++ \"\\n\""]
+lcis = ["log", "--no-graph", "--reversed", "-r", "::@ ~ ::trunk()", "-T", "\"- \" ++ commit_id.short(7) ++ \" \" ++ description.first_line() ++ \"\\n\""]
 de = ["describe", "--editor"]
 e = ["edit"]
 gfa = ["git", "fetch", "--all-remotes"]
 gi = ["git", "init"]
 gp = ["git", "push"]
-gpo = ["git", "push", "-b", "main", "--remote", "origin"]
+gpo = ["git", "push", "-b", "main|master", "--remote", "origin"]
 la = ["log", "-r", "all()"]
 n = ["new"]
 re = ["restore"]
